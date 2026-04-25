@@ -1,0 +1,24 @@
+{
+  "name": "projectmata/mobile-device-sensors",
+  "description": "Device motion and proximity sensor plugin for NativePHP Mobile",
+  "type": "nativephp-plugin",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Projectmata\\MobileDeviceSensors\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Projectmata\\MobileDeviceSensors\\MobileDeviceSensorsServiceProvider"
+      ]
+    },
+    "nativephp": {
+      "manifest": "nativephp.json"
+    }
+  },
+  "require": {
+    "php": "^8.1"
+  }
+}
